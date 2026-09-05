@@ -1,7 +1,10 @@
 # PeekESP
 
 A physical system-metrics dashboard: an ESP32 with a 1.14" display showing live
-CPU, RAM, storage, temperature and throughput for a remote Linux box.
+CPU, RAM, storage, temperature and throughput for one machine or several -
+Windows, Linux or Mac - anywhere on the internet.
+
+<img src="https://raw.githubusercontent.com/shouravx/PeekESP/main/img/dashboard.jpeg" alt="The PeekESP dashboard on a TTGO T-Display" width="720">
 
 This wiki is the **operational** reference — what to set, in what order, and
 what to do when something is wrong. For what the project *is* and how it is
@@ -14,6 +17,7 @@ built, see the [README](https://github.com/shouravx/PeekESP).
 | **[Configuration Reference](Configuration-Reference)** | Every value, where it lives, what it should be |
 | **[Runbook](Runbook)** | Bring-up in order, each step with a check |
 | **[Troubleshooting](Troubleshooting)** | Symptom → cause |
+| **[Screens](Screens)** | Every screen, photographed, and what each part means |
 
 ## The three pieces
 
