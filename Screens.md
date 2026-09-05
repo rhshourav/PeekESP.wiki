@@ -85,9 +85,9 @@ paired device.
 Not photographed yet. Both are pages on the same carousel as the dashboard —
 tap the left button past the last machine.
 
-**Clock** has two faces, both on Dhaka time: one with seconds, weekday and full
-date, and a vanilla one that is the time and nothing else, for reading across a
-room.
+**Clock** is Dhaka time in 12-hour format, with seconds, an AM/PM marker,
+weekday and full date, and a bar that fills across the minute so the page never
+looks frozen.
 
 **Power** shows the board's own cell — charge, voltage, and whether something
 external is holding it up — with the monitored machine's battery underneath it.
