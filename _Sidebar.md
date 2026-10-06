@@ -3,8 +3,10 @@
 - [Home](Home)
 - [Configuration Reference](Configuration-Reference)
 - [Runbook](Runbook)
-- [Troubleshooting](Troubleshooting)
 - [Screens](Screens)
+- [Troubleshooting](Troubleshooting)
+- [MYSYS2 Python env Error](mysys2_python_env_error)
+
 
 ---
 
