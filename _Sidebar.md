@@ -10,6 +10,6 @@
 
 ---
 
-[Repository](https://github.com/shouravx/PeekESP)
-· [Worker](https://github.com/shouravx/PeekESP/tree/main/cloudflare)
-· [Firmware](https://github.com/shouravx/PeekESP/blob/main/PeekESP/PeekESP.ino)
+[Repository](https://github.com/rhshourav/PeekESP)
+· [Worker](https://github.com/rhshourav/PeekESP/tree/main/cloudflare)
+· [Firmware](https://github.com/rhshourav/PeekESP/blob/main/PeekESP/PeekESP.ino)
