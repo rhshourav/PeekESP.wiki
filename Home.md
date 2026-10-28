@@ -4,11 +4,11 @@ A physical system-metrics dashboard: an ESP32 with a 1.14" display showing live
 CPU, RAM, storage, temperature and throughput for one machine or several -
 Windows, Linux or Mac - anywhere on the internet.
 
-<img src="https://raw.githubusercontent.com/shouravx/PeekESP/main/img/dashboard.jpeg" alt="The PeekESP dashboard on a TTGO T-Display" width="720">
+<img src="https://raw.githubusercontent.com/rhshourav/PeekESP/main/img/dashboard.jpeg" alt="The PeekESP dashboard on a TTGO T-Display" width="720">
 
 This wiki is the **operational** reference — what to set, in what order, and
 what to do when something is wrong. For what the project *is* and how it is
-built, see the [README](https://github.com/shouravx/PeekESP).
+built, see the [README](https://github.com/rhshourav/PeekESP).
 
 ## Start here
 
@@ -23,7 +23,7 @@ built, see the [README](https://github.com/shouravx/PeekESP).
 
 ```
 ┌─────────┐   pushes    ┌────────────┐   polls    ┌────────┐
-│ DietPi  │ ──────────▶ │ Cloudflare │ ◀───────── │ ESP32  │
+│ DietPi  │ ──────────▶ │CF / Render│ ◀───────── │ ESP32  │
 │  agent  │   /ingest   │   Worker   │ /telemetry │ display│
 └─────────┘             └────────────┘            └────────┘
 ```
